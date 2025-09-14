@@ -1,0 +1,8 @@
+This is a test file for Task 4.
+We will use it to learn about fork and execl.
+The main goal is to search for the word 'main'.
+This line does not contain the keyword.
+This line either.
+Yet this line contains the keyword main.
+Another line with 'main'.
+End of the test file.
